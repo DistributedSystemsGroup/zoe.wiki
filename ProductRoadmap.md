@@ -1,6 +1,6 @@
 The origins of Zoe are those of a prototype built for research purposes. Now, at [Eurecom](http://www.eurecom.fr/ds/), it is being used for teaching activities and laboratories, by PhD students and other researches. To satisfy these needs, Zoe needs to grow into a solid product with a set of standard features.
 
-This page lists the features we are planning, divided in two parts. First are the items that we are developing in the next release cycle.
+This page lists the features we are planning, divided in two parts. First are the items that we are developing in the current release cycle, then everything else, that still has to find a release slot or needs more time to mature.
 
 ## Currently under development --> targeting end of February 2017
 
