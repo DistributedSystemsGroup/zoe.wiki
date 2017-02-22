@@ -4,9 +4,8 @@ This page lists the features we are planning, divided in two parts. First are th
 
 ## Currently under development --> targeting end of February 2017
 
-* Update Docker API and develop new backend for Swarm 1.2.6: Docker is known to break APIs even between minor version releases, a new backend duplicates lots of code, but gives us a clean upgrade path
-* Update ZApps and their format: for reasons of visibility, maintainability, automatic building, testing and recent changes to Zoe internal we need to revise ZApps and their distribution mechanism. We are planning to build and deploy a packaging mechanism that would help working with ZApps, without having to dig through the current zoe-applications repository.
-* User-level web interface: improve the user interface so users are able to list available ZApps and run them
+* Update Docker API and develop new backend for Swarm 1.2.6: Docker is known to break APIs even between minor version releases, a new backend duplicates lots of code, but gives us a clean upgrade path (DONE)
+* Small revision and clean-up of the ZApp JSON description format
 * Guest users: re-enable the guest role and implement a basic quota of one ZApp at a time
 
 ## Other features planned, but without a release date yet
@@ -18,3 +17,5 @@ This page lists the features we are planning, divided in two parts. First are th
 * Priorities: implement a multi-queue scheduler to manage queues of ZApps with different priorities.  The focus for this bullet point is more on the administrator/sysdamin manageability than on having fancy scheduling techniques.
 * Scripting and APIs: advanced users want to run scripted experiments on Zoe. Improve the APIs and the scripting usability of the command-line tools
 * Storage: workspaces have many limitations and permission problems. Is there a better way to do storage for ZApps?
+* User interface: better and more complete web and command-line interfaces
+  * improve the user interface so users are able to list available ZApps and run them
