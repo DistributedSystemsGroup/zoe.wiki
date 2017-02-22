@@ -17,3 +17,4 @@ This page lists the features we are planning, divided in two parts. First are th
 * User roles and quotas: increment the current user management with the possibility of defining custom roles and quotas on the number and size of ZApps that each user belonging to a certain role can run simultaneously
 * Priorities: implement a multi-queue scheduler to manage queues of ZApps with different priorities.  The focus for this bullet point is more on the administrator/sysdamin manageability than on having fancy scheduling techniques.
 * Scripting and APIs: advanced users want to run scripted experiments on Zoe. Improve the APIs and the scripting usability of the command-line tools
+* Storage: workspaces have many limitations and permission problems. Is there a better way to do storage for ZApps?
