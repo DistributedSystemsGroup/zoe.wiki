@@ -32,12 +32,9 @@ Any modern system must be able to cope with faults and failures of any kind. Zoe
 
 This list includes more down-to-Earth features that deal with our users and system administrator requests.
 
-* Zoe backend: Swarm is in maintenance mode and alternative backends do not offer the low-level capabilities Zoe needs, especially for developing our research roadmap. For this reason we need a custom backend that Zoe can use to talk directly with the Docker engines on each host of the cluster.
 * Availability zones: Administrators should be able to partition resources to isolate certain users
 * Mark hosts as offline: to upgrade the host operating system and perform other maintenance operations, administrators should have the ability of temporarily taking an host offline
 * User roles and quotas: increment the current user management with the possibility of defining custom roles and quotas on the number and size of ZApps that each user belonging to a certain role can run simultaneously
 * Priorities: implement a multi-queue scheduler to manage queues of ZApps with different priorities.  The focus for this bullet point is more on the administrator/sysdamin manageability than on having fancy scheduling techniques.
 * Scripting and APIs: advanced users want to run scripted experiments on Zoe. Improve the APIs and the scripting usability of the command-line tools
 * Storage: workspaces have many limitations and permission problems. Is there a better way to do storage for ZApps?
-* User interface: better and more complete web and command-line interfaces
-  * improve the user interface so users are able to list available ZApps and run them
