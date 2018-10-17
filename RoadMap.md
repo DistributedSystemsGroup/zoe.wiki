@@ -26,7 +26,7 @@ Users are usually bad guessers on how many resources a particular application wi
 
 ## Fault tolerance
 
-Any modern system must be able to cope with faults and failures of any kind. Zoe is currently built around state of the art mechanisms for fault tolerance, but this does not stop us from further investigating fault tolerance mechanisms both for Zoe itself and for the applications it runs.
+Any modern system must be able to cope with faults and failures of any kind. The Zoe front-end and back-end need the ability to be replicated for fault tolerance and performance.
 
 ## Other features planned, but without a release date yet
 
@@ -34,7 +34,6 @@ This list includes more down-to-Earth features that deal with our users and syst
 
 * Availability zones: Administrators should be able to partition resources to isolate certain users
 * Mark hosts as offline: to upgrade the host operating system and perform other maintenance operations, administrators should have the ability of temporarily taking an host offline
-* User roles and quotas: increment the current user management with the possibility of defining custom roles and quotas on the number and size of ZApps that each user belonging to a certain role can run simultaneously
 * Priorities: implement a multi-queue scheduler to manage queues of ZApps with different priorities.  The focus for this bullet point is more on the administrator/sysdamin manageability than on having fancy scheduling techniques.
 * Scripting and APIs: advanced users want to run scripted experiments on Zoe. Improve the APIs and the scripting usability of the command-line tools
 * Storage: workspaces have many limitations and permission problems. Is there a better way to do storage for ZApps?
